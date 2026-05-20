@@ -1,0 +1,17 @@
+# 학습 원본 자료 (배포 불필요)
+*.hwp
+*.hwpx
+*.docx
+
+# Claude 설정
+.claude/
+
+# OS / 에디터
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
+*.tmp
+
+# 로그
+*.log
